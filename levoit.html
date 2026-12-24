@@ -200,8 +200,7 @@
        ========================================= */
     .hero {
       width: 100%;
-      padding-bottom: 2cm;
-      background-color: #640e0f;
+      padding: 0;
     }
 
     .hero-banner {
@@ -393,17 +392,7 @@
 
     .bento-card-hero {
       grid-column: 1 / -1;
-      display: grid;
-      grid-template-columns: minmax(0, 1.4fr) minmax(280px, 0.6fr);
-      min-height: clamp(380px, 64vh, 680px);
-    }
-
-    .bento-card-hero .bento-body {
-      display: flex;
-      flex-direction: column;
-      align-items: flex-start;
-      justify-content: center;
-      text-align: left;
+      height: clamp(380px, 64vh, 680px);
     }
 
     .bento-card .img-spot {
@@ -414,10 +403,11 @@
     }
 
     .bento-hero-image {
+      position: absolute;
+      inset: 0;
       display: block;
       width: 100%;
       height: 100%;
-      min-height: 0;
       object-fit: cover;
       object-position: center;
     }
@@ -594,11 +584,6 @@
       }
 
       .bento-card-hero {
-        grid-template-columns: minmax(0, 1fr);
-        min-height: 0;
-      }
-
-      .bento-hero-image {
         height: auto;
         aspect-ratio: 16 / 9;
       }
@@ -705,14 +690,6 @@
             loading="lazy"
             decoding="async"
           />
-          <div class="bento-body">
-            <h3>Comfortable, Cleaner Air for Every Room</h3>
-            <p>
-              Discover thoughtful air care designed to fit your home and
-              everyday routine.
-            </p>
-            <a href="#products" class="btn btn-primary">Explore Air Purifiers</a>
-          </div>
         </article>
 
         <!-- Four supporting feature cards -->
